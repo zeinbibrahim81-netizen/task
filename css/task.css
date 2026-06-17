@@ -356,7 +356,7 @@ border-radius: 10px;
 }
 .topproduct{
 
-	background: url("mage/Ecomm-clothing-Header.png") no-repeat center / cover;
+	background: url("../mage/Ecomm-clothing-Header.png") no-repeat center / cover;
 
 	opacity: 85%;
 }
