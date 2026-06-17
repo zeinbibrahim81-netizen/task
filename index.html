@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>task</title>
+	<link rel="stylesheet" href="css/bootstrap.min.css" >
+	<link rel="stylesheet" href="css/all.min.css" >
+	<link rel="stylesheet" href="css/task.css" >
+
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+</head>
+<body>
+
+<header> 
+  <nav class="text-custom top-0 py-3 position-fixed w-100" >
+    <div class="container">
+
+    <div class="d-flex align-items-center justify-content-between flex-wrap flex-lg-nowrap">
+      <div class="d-flex justify-content-between align-items-center">
+        <a class="logo text-decoration-none text-primary fs-1 ms-2" href="#">Zeinab <span class="text-white ">Ibrahim</span></a>
+        
+        <button id="menuToggle" class="btn d-lg-none border-primary text-primary px-2 py-1 ms-3" style="font-size: 1.5rem;">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      
+      <div id="navMenu" class="mb-2">
+        <ul class="d-flex align-items-center list-unstyled gap-3 gap-lg-4 justify-content-center m-0 p-0">
+          <li><a class="nav-link active" href="#">Home</a></li>
+          <li><a class="nav-link" href="blog.html">Blog</a></li>
+          <li><a class="nav-link" href="product.html">Gallery</a></li>
+          <li><a class="nav-link" id="calculator" href="Calculator.html">Calculator</a></li>
+          <li><a class="nav-link" href="contactme.html">Contact us</a></li>
+        </ul>
+      </div>
+<div class="theme-switcher d-flex align-items-center gap-1 p-1" style="background-color: var(--glas-bg); border-radius: 30px; border: 1px solid rgba(255, 255, 255, 0.1);">
+  <button id="sunBtn"  class="btn btn-sm rounded-circle d-flex align-items-center ">
+    <i class="fa-solid fa-sun"></i>
+  </button>
+  <button id="moonBtn" class="btn btn-sm rounded-circle d-flex align-items-center active-theme">
+    <i class="fa-solid fa-moon"></i>
+  </button>
+</div>
+    </div> 
+  </div>
+</nav>
+</header>
+<section class="home d-flex align-items-center" id="home">
+  <div class="container">
+    <div class="row align-items-center justify-content-center gap-5 gap-md-0">
+      <div class="col-md-7 home-text d-flex flex-column text-start">
+        <h1 class="mt-2 fs-1 fw-bold">hi, it's <span class="text-primary">Zeinab</span></h1>
+        <h3 class="my-2 ">i'm a <span class="text-primary">Front Developer</span></h3>
+        <p class="fs-6 fw-light w-100 w-md-75 my-3 ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti pariatur nemo quasi accusantium a quod sed odio ex numquam soluta?</p>
+        
+        <div class="social-icons d-flex align-items-center justify-content-start fs-3 gap-3">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+        </div>
+        
+        <div class="d-flex gap-3 align-items-center mt-4">
+          <a href="#" class="btn btn-custom active px-4 py-2 text-decoration-none rounded">read more</a>
+          <a href="#contact" class="btn btn-custom px-4 py-2 text-decoration-none rounded">Contact</a>
+        </div>
+      </div>
+      
+      <div class="col-md-5 home-img text-center">
+        <img src="mage/file_00000000faf87243bf48b664d240c561.png" alt="profile-img" class="img-fluid">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- //project -->
+
+<section id="projects" class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold fs-1 mb-5 ">Featured <span class="text-primary">Projects</span></h2>
+    
+    <div class="row row-cols-1 row-cols-md-3 g-4 ">
+      <!-- //card1 -->
+      <div class="col">
+        <div class="card h-100 project-card border-0  d-flex flex-column">
+       
+          <div class="position-relative ">
+            <img src="mage/Annotation 2026-06-16 115227.png" class="card-img-top crud " alt="CRUD System">
+            <div class="show-project d-flex align-items-center justify-content-center">
+               <a href="https://zeinbibrahim81-netizen.github.io/crud/" target="_blank" class="btn btn-light rounded-pill px-4">Live Demo</a>
+            </div>
+          </div>
+          
+          <div class="card-body d-flex justify-content-between flex-column flex-grow-1">
+            <h5 class="card-title fw-bold ">CRUD System</h5>
+            <p class=" small " dir="rtl">
+              نظام إدارة بيانات متكامل (إضافة، عرض، تعديل، حذف) مع تخزين البيانات في الـ LocalStorage لضمان بقائها.
+            </p>
+            <div class="mt-3 d-flex gap-2 justify-content-end">
+              <span class="badge bg-primary  fs-6 px-3 py-2 ">JavaScript</span>
+              <span class="badge border border-primary text-primary fs-6 px-3 py-2 ">Logic</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- //caed2 -->
+      <div class="col">
+        <div class="card h-100 project-card border-0 d-flex flex-column">
+          
+          <div class="position-relative overflow-hidden">
+            <img src="mage/Annotation 2026-06-15 210021.png" class="card-img-top" alt="CRUD System">
+            <div class="show-project d-flex align-items-center justify-content-center">
+              <a href="https://6a303b7949660433f1c7361f--venerable-cactus-ad9efe.netlify.app/" target="_blank" class="btn btn-light rounded-pill px-4">Live Demo</a>
+            </div>
+          </div>
+          
+          <div class="card-body d-flex justify-content-between flex-column flex-grow-1">
+            <h5 class="card-title fw-bold ">ToDoList </h5>
+            <p class=" small " dir="rtl">
+            تطبيق تنظيم وتصنيف مهام تفاعلي مبني بـ React.js ومكتبة Material-UI لتنظيم المهام اليومية وفرزها وتحديثها لحظياً بواجهة عصرية متجاوبة بالكامل.
+            <div class="mt-3 d-flex gap-2 justify-content-end">
+              <span class="badge bg-primary fs-6 px-3 py-2">React</span>
+              <span class="badge border border-primary text-primary fs-6 px-3 py-2">Material UI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- //caed3 -->
+      <div class="col">
+        <div class="card h-100 project-card border-0 d-flex flex-column">
+          
+       <div class="position-relative overflow-hidden"> 
+            
+
+              <div class="swiper mySwiper w-100 h-100">
+                <div class="swiper-wrapper">
+                    
+                 
+                    <div class="swiper-slide">
+                        <img src="mage/nav.png" class="card-img-top" alt="landing page">
+                    </div>
+                 
+                    <div class="swiper-slide">
+                        <img src="mage/landing 224913.png" class="card-img-top " alt="landing page">
+                    </div>
+                 
+                    <div class="swiper-slide">
+                        <img src="mage/singlepro.png" class="card-img-top" alt="landing page">
+                    </div>
+                 
+                    <div class="swiper-slide">
+                        <img src="mage/addtocart.png" class="card-img-top" alt="landing page">
+                    </div>
+                
+                    <div class="swiper-slide">
+                        <img src="mage/localhost_3002_dashbord_users.png" class="card-img-top" alt="  Product">
+                    </div>
+                
+                    <div class="swiper-slide">
+                        <img src="mage/localhost_3002_dashbord_product_add.png" class="card-img-top" alt="  Product">
+                    </div>
+                 
+                    <div class="swiper-slide">
+                        <img src="mage/localhost_3002_dashbord_product_add (1).png" class="card-img-top" alt="  Product">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="mage/register.png" class="card-img-top" alt="  Product">
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+       
+
+        </div>
+            <div class="card-body d-flex  justify-content-between flex-column flex-grow-1 ">
+            <h5 class="card-title fw-bold ">E-commerce Website</h5>
+            <p class=" small " dir="rtl">
+  متجر إلكتروني متكامل مبني بـ React.js، يركز على الأداء الوظيفي والـ Logic عبر واجهة تسوق ولوحة تحكم (Dashboard) مربوطة مع Laravel Backend خارجي عبر الـ Fetch API
+            </p>
+         
+        
+     
+            <div class="mt-3 d-flex gap-2  justify-content-end">
+
+              <span class="badge bg-primary fs-6 px-3 py-2 ">React</span>
+            
+              <span class="badge border border-primary text-primary fs-6 px-3 py-2 ">Logic</span>
+                 <a href="https://github.com/zeinbibrahim81-netizen/react-e-commerce-with-dashbord" target="_blank" class="btn btn-danger rounded-pill px-4 btn-sm fw-bold">
+                github code
+            </a>  
+          
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- //caed4 -->
+      <div class="col">
+        <div class="card h-100 project-card border-0 d-flex flex-column">
+       
+          <div class="position-relative overflow-hidden">
+            <img src="mage/Annotation 2026-06-16 121512.png" class="card-img-top " alt="CRUD System">
+            <div class="show-project d-flex align-items-center justify-content-center">
+               <a href="https://zeinbibrahim81-netizen.github.io/xo-game/" target="_blank" class="btn btn-light rounded-pill px-4">Live Demo</a>
+            </div>
+          </div>
+          
+          <div class="card-body d-flex justify-content-between flex-column flex-grow-1">
+            <h5 class="card-title fw-bold ">XO GAME</h5>
+            <p class=" small " dir="rtl">
+            XO GAME 
+            </p>
+            <div class="mt-3 d-flex gap-2 justify-content-end">
+              <span class="badge bg-primary fs-6 px-3 py-2 ">JavaScript</span>
+              <span class="badge border border-primary text-primary fs-6 px-3 py-2 ">JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     
+
+    </div>
+  </div>
+</section>
+<section class="py-5 text-center my-5" id="skills">
+  <div class="container">
+    <h2 class="py-4  fw-bold fs-1">My skills</h2>
+    <div class="row g-4 ">
+      
+      <div class="col-lg-4 col-md-6">
+        <div class="skils-content align-items-center d-flex flex-column j bg-primary p-4 rounded text-center h-100">
+          <i class="fa-solid fa-code fs-1 p-3"></i>
+          <h3 class="p-2 fw-bold">frontend Development</h3>
+          <p class="fw-light small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim placeat dolore sit atque quos. Voluptatibus quaerat, ex, iure reprehenderit.</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-4 col-md-6">
+        <div class="skils-content bg-primary p-4 rounded text-center h-100">
+          <i class="fa-solid fa-code fs-1 p-3"></i>
+          <h3 class="p-2 fw-bold">frontend Development</h3>
+          <p class="fw-light small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim placeat dolore sit atque quos. Voluptatibus quaerat, ex, iure reprehenderit.</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-4 col-md-6">
+        <div class="skils-content bg-primary p-4 rounded text-center h-100">
+          <i class="fa-solid fa-code fs-1 p-3"></i>
+          <h3 class="p-2 fw-bold">frontend Development</h3>
+          <p class="fw-light small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim placeat dolore sit atque quos. Voluptatibus quaerat, ex, iure reprehenderit.</p>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+
+
+<footer id="footer"  class="py-4 ">
+  <div class="container text-center">
+    <div class="social-icons d-flex align-items-center justify-content-center fs-3 gap-3 mb-4">
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+    </div>
+    
+    <div class="list mb-3">
+      <ul class="d-flex align-items-center list-unstyled gap-4 justify-content-center p-0">
+        <li><a class="nav-link small" href="#skills">skills</a></li>
+        <li><a class="nav-link small" href="/Calculator.html">calculator</a></li>
+        <li><a class="nav-link small" href="/contactme.html">Contact us</a></li>
+        <li><a class="nav-link small" href="">Home</a></li>
+      </ul>
+    </div>
+    <p class="copyright py-2 small m-0">&copy; zeinab ibrahim | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="js/all.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/task.js"></script>
+</body>
+</html>

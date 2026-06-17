@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	
+  	<link rel="stylesheet" href="css/all.min.css" >
+	<link rel="stylesheet" href="css/bootstrap.min.css" >
+	<link rel="stylesheet" href="css/task.css" >
+	<title>contact me</title>
+
+
+</head>
+<body>
+
+<div class="container d-flex align-items-center justify-content-center vh-100">
+    <div class="row w-100 align-items-start justify-content-center" style="max-width: 1000px;">
+        
+        <div class="col-12 col-md-6 mb-4 mb-md-0">
+            <form action="" id="form" class="w-100">
+                <div class="mb-3">
+                 
+                    <label class="form-label" for="Nameinput">Your name :</label>
+                    <input type="text" class="form-control" id="Nameinput" placeholder="enter your name" >
+                    <div class="invalid-feedback">Name must be at least 3 characters.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="EmailInput" class="form-label">Email address :</label>
+                    <input type="email" class="form-control" id="EmailInput" placeholder="name@example.com">
+                    <div class="invalid-feedback">Email address cannot be empty.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="TextArea" class="form-label">Your Message </label>
+                    <textarea class="form-control" id="TextArea" rows="3"></textarea>
+                    <div class="invalid-feedback">Message must be at least 10 characters.</div>
+                </div>
+                <button type="submit" id="submit" class="btn btn-custom w-100">Send Message</button>
+                <div id="successMessage" class="alert alert-success mt-3 d-none" role="alert">
+ Message sent successfully! Thank you for contacting us.
+</div>
+            </form>
+        </div>
+
+        <div class=" col-12 col-md-6 ps-md-5 h-100  ">
+			<div class="contact-me-icon mb-3 bg-primary rounded ">
+        <h5 class=" mb-2 fw-bold p-4">Contact Information</h5>
+
+            <ul class="list-unstyled  pt-2">
+                <li > 
+                    <i class="fa-solid fa-phone"></i> 
+                    <span>+963</span>
+                </li>
+                <li > 
+                    <i class="fa-solid fa-envelope"></i>  
+                    <a href="mailto:zeinbibrahim81email@gmail.com" class="text-decoration-none text-white">Zeinbibrahim81@gmail.com</a>
+                </li>
+                <li>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Damascus</span>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+</div>
+<script src="js/task.js" ></script>
+	<script src="js/all.min.js"></script>
+	
+	<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
